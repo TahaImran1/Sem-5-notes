@@ -1,13 +1,21 @@
-body.final-notes {
-  display: block;
-  height: auto;
-  overflow: visible;
-  font-family: system-ui, sans-serif;
+.final-notes [hidden] {
+  display: none;
 }
 
-.final-notes main {
-  width: min(1100px, 100% - 36px);
-  margin: 38px auto 64px;
+.final-notes #main-content {
+  min-width: 0;
+}
+
+.final-notes .nav-section-title {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  font-family: inherit;
+  text-align: left;
+}
+
+.final-notes .nav-section-title[aria-expanded="false"] .chevron {
+  transform: rotate(-90deg);
 }
 
 .final-notes header p:last-child {
@@ -15,20 +23,13 @@ body.final-notes {
   color: var(--mt);
 }
 
-.final-notes nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 16px;
-  margin: 12px 0 20px;
-}
-
-.final-notes a {
+.final-notes main a {
   color: #ef9b80;
   text-underline-offset: 3px;
   overflow-wrap: anywhere;
 }
 
-.final-notes a:focus-visible, .final-notes summary:focus-visible {
+.final-notes :is(a, button, summary):focus-visible {
   outline: 2px solid var(--exp-bd);
   outline-offset: 4px;
 }
@@ -37,10 +38,6 @@ body.final-notes {
   margin: 22px 0;
   padding: clamp(16px, 4vw, 34px);
   overflow: visible;
-}
-
-.final-notes .topic-card h2, .final-notes .topic-card h3 {
-  display: block;
 }
 
 .final-notes .topic-card h3 {
@@ -102,16 +99,24 @@ body.final-notes {
     --sb: #fff;
     --bd: #ddd;
     --ac: #83371f;
+    display: block;
+    height: auto;
+    overflow: visible;
     font-size: 11pt;
   }
-  .final-notes main {
+  .final-notes #main-content {
     width: 100%;
-    margin: 0;
+    height: auto;
+    overflow: visible;
+    padding: 0;
   }
-  .final-notes nav {
+  .final-notes :is(#sidebar, #menu-toggle, #sidebar-backdrop, #back-to-top, .bottom-nav) {
     display: none;
   }
-  .final-notes a {
+  .final-notes .topic-card[hidden] {
+    display: block;
+  }
+  .final-notes main a {
     color: #533728;
   }
   .final-notes .topic-card :is(p, ul, ol), .final-notes summary {

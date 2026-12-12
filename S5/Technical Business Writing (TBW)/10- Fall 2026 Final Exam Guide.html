@@ -4,32 +4,120 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TBW Fall 2026 Final Exam Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../notes.css">
   <link rel="stylesheet" href="final-notes.css">
 </head>
 <body class="final-notes">
-<main>
-  <nav aria-label="Course links">
-    <a href="../index.html">Semester 5 notes</a>
-    <a href="9- The Job Search.html">Chapter 16 notes</a>
-    <a href="../../../TW/FinalExamSyllabusTBW.pdf">Fall 2026 syllabus PDF</a>
-  </nav>
+<button id="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+<div id="sidebar-backdrop"></div>
+<nav id="sidebar" aria-label="TBW module navigation">
+  <div class="sidebar-header">
+    <div class="sidebar-header-text">
+      <div class="sidebar-course-label">Course Notes</div>
+      <div class="sidebar-title">Technical &amp; Business Writing</div>
+    </div>
+  </div>
+  <div class="sidebar-search-wrap">
+    <input type="search" id="search-input" placeholder="Search topics&hellip;" aria-label="Search topics">
+  </div>
+  <ul class="nav-list" id="nav-list">
+    <li>
+      <a class="nav-module-link" href="./1- Technical Communication in the Workplace.html">
+        <span class="nav-num">01</span>Technical Communication in the Workplace
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./2- Correspondence.html">
+        <span class="nav-num">02</span>Correspondence
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./3- Presentations.html">
+        <span class="nav-num">03</span>Presentations &amp; Delivery
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./4- Exam Prep Midterm I.html">
+        <span class="nav-num">04</span>Exam Prep: Midterm I
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./5- Technical Research.html">
+        <span class="nav-num">05</span>Technical Research &amp; IEEE Documentation
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./6- Formatting Reports and Proposals.html">
+        <span class="nav-num">06</span>Formatting Reports &amp; Proposals
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./7- Reports for Information and Analysis.html">
+        <span class="nav-num">07</span>Reports for Info &amp; Analysis
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./8- Midterm 2 Grand Exam Prep &amp; Solved Past Papers.html">
+        <span class="nav-num">08</span>Midterm 2 Grand Exam Vault
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./9- The Job Search.html">
+        <span class="nav-num">09</span>The Job Search
+      </a>
+    </li>
+    <li class="nav-section">
+      <button class="nav-section-title" type="button" aria-expanded="true" aria-controls="topic-list">
+        <span>10. Fall 2026 Final Exam Guide</span><span class="chevron" aria-hidden="true">&#9660;</span>
+      </button>
+      <ul class="nav-sublist" id="topic-list">
+        <li>
+          <a href="#audit">
+            <span class="nav-num">01</span><span class="nav-topic-title">Coverage plan</span>
+          </a>
+        </li>
+        <li>
+          <a href="#workplace">
+            <span class="nav-num">02</span><span class="nav-topic-title">Workplace communication</span>
+          </a>
+        </li>
+        <li>
+          <a href="#research">
+            <span class="nav-num">03</span><span class="nav-topic-title">Research components</span>
+          </a>
+        </li>
+        <li>
+          <a href="#reports">
+            <span class="nav-num">04</span><span class="nav-topic-title">Report types</span>
+          </a>
+        </li>
+        <li>
+          <a href="#writing">
+            <span class="nav-num">05</span><span class="nav-topic-title">Writing desk</span>
+          </a>
+        </li>
+        <li>
+          <a href="#mock">
+            <span class="nav-num">06</span><span class="nav-topic-title">Mixed mock</span>
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li><a class="nav-module-link" href="../index.html">&larr; Semester 5 notes</a></li>
+  </ul>
+</nav>
+<main id="main-content">
+<div class="module-container">
   <header class="module-header">
     <p class="module-eyebrow">Technical &amp; Business Writing</p>
     <h1 class="module-title">Fall 2026 Final Exam Guide</h1>
     <p>Use the coverage plan to pick your reading, then work through the writing models and mixed mock with the answers closed.</p>
+    <p><a href="../../../TW/FinalExamSyllabusTBW.pdf">Fall 2026 syllabus PDF</a></p>
   </header>
-  <nav aria-label="On this page">
-    <a href="#audit">Coverage plan</a>
-    <a href="#workplace">Workplace communication</a>
-    <a href="#research">Research components</a>
-    <a href="#reports">Report types</a>
-    <a href="#writing">Writing desk</a>
-    <a href="#mock">Mixed mock</a>
-  </nav>
 
   <section class="topic-card" id="audit">
-    <h2>Syllabus coverage and completion plan</h2>
+    <h2><span class="topic-num">1</span>Syllabus coverage and completion plan</h2>
     <p><strong>Writing documents:</strong> email, business letters, informal reports and job application/cover letter. <strong>MCQs and case study:</strong> business culture and ethics, components of technical research, presentation skills and interview skills. The syllabus also lists the seven chapter rows below.</p>
     <div class="table-scroll" tabindex="0" role="region" aria-label="Syllabus coverage and study plan">
       <table>
@@ -56,7 +144,7 @@
   </section>
 
   <section class="topic-card" id="workplace">
-    <h2>Workplace communication, culture and ethics</h2>
+    <h2><span class="topic-num">2</span>Workplace communication, culture and ethics</h2>
     <h3>Chapter 2 writing process</h3>
     <ol>
       <li><strong>Plan.</strong> Determine the purpose, analyze readers, collect information, outline the content and plan the layout and graphics. Write a one-sentence purpose and a separate sentence stating the reader response you want. Choose which material belongs in the opening, body or conclusion.</li>
@@ -79,7 +167,7 @@
   </section>
 
   <section class="topic-card" id="research">
-    <h2>Components of technical research</h2>
+    <h2><span class="topic-num">3</span>Components of technical research</h2>
     <p>Start with the decision or question, then explain how you gathered and evaluated the evidence. A research case may ask you to design a study, identify where information belongs or diagnose a flaw.</p>
     <div class="table-scroll" tabindex="0" role="region" aria-label="Technical research components">
       <table>
@@ -124,7 +212,7 @@
   </section>
 
   <section class="topic-card" id="reports">
-    <h2>Choosing and writing an informal report</h2>
+    <h2><span class="topic-num">4</span>Choosing and writing an informal report</h2>
     <p>First select the <strong>purpose</strong>, then the <strong>delivery format</strong>. A progress report for a project director commonly uses an internal memo. A progress report for a client commonly uses a business letter. Follow a required template. Use a formal report when complexity and reader needs call for front matter, structured discussion and end material. Chapter 10 describes informal reports as commonly two to five pages and formal reports as often six or more pages of text. Treat these as typical ranges.</p>
     <p><strong>Formal report sequence.</strong> Cover/title page → transmittal letter or memo → contents → list of illustrations where useful → executive summary → introduction → discussion → conclusions/recommendations → end material such as references and appendices. A transmittal hands over the report and establishes context. The executive summary conveys the substance.</p>
     <p><strong>Informal ABC.</strong> Open with purpose, scope and a capsule finding or status. Use specific headings in the body to group evidence. Close with implications, next steps or monitoring as appropriate. Add precise numbers, dates or criteria from the prompt. State uncertainty when a cause or result is still unverified.</p>
@@ -180,7 +268,7 @@
   </section>
 
   <section class="topic-card" id="writing">
-    <h2>Writing desk</h2>
+    <h2><span class="topic-num">5</span>Writing desk</h2>
     <p>Choose the document and plan ABC before drafting. For routine requests, approvals and updates, give the main point quickly. For sensitive bad news, a brief, relevant opening and a clear reason can help the reader understand the decision. Give the decision clearly and end with a feasible next step.</p>
     <div class="table-scroll" tabindex="0" role="region" aria-label="Document format checklist">
       <table>
@@ -225,7 +313,7 @@
   </section>
 
   <section class="topic-card" id="mock">
-    <h2>Mixed final practice</h2>
+    <h2><span class="topic-num">6</span>Mixed final practice</h2>
     <p>This original practice set uses the syllabus topics. The 80-point total and 100-minute target are for self-study. Spend about 12 minutes on MCQs, 28 on cases and 60 on the four documents. Open each key after attempting its questions.</p>
     <h3>Part A · 12 MCQs, 1 point each</h3>
     <ol>
@@ -361,6 +449,17 @@
       <a href="../../../TW/past papers/mid 2/TBW MID II MERGED.pdf">Midterm II papers</a>.
     </p>
   </section>
+  <nav class="bottom-nav" aria-label="Topic navigation" hidden>
+    <button type="button" id="prev-btn" hidden>
+      <div><span class="btn-label">&larr; Previous</span><span class="btn-title"></span></div>
+    </button>
+    <button type="button" id="next-btn" hidden>
+      <div><span class="btn-label">Next &rarr;</span><span class="btn-title"></span></div>
+    </button>
+  </nav>
+</div>
 </main>
+<button id="back-to-top" type="button" aria-label="Back to top">&#9650;</button>
+<script src="final-notes-nav.js"></script>
 </body>
 </html>

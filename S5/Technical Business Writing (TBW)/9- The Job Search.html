@@ -4,30 +4,114 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>TBW Chapter 16 · The Job Search</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../notes.css">
   <link rel="stylesheet" href="final-notes.css">
 </head>
 <body class="final-notes">
-<main>
-  <nav aria-label="Course links">
-    <a href="../index.html">Semester 5 notes</a>
-    <a href="10- Fall 2026 Final Exam Guide.html">Final exam guide</a>
-  </nav>
+<button id="menu-toggle" type="button" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false">&#9776;</button>
+<div id="sidebar-backdrop"></div>
+<nav id="sidebar" aria-label="TBW module navigation">
+  <div class="sidebar-header">
+    <div class="sidebar-header-text">
+      <div class="sidebar-course-label">Course Notes</div>
+      <div class="sidebar-title">Technical &amp; Business Writing</div>
+    </div>
+  </div>
+  <div class="sidebar-search-wrap">
+    <input type="search" id="search-input" placeholder="Search topics&hellip;" aria-label="Search topics">
+  </div>
+  <ul class="nav-list" id="nav-list">
+    <li>
+      <a class="nav-module-link" href="./1- Technical Communication in the Workplace.html">
+        <span class="nav-num">01</span>Technical Communication in the Workplace
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./2- Correspondence.html">
+        <span class="nav-num">02</span>Correspondence
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./3- Presentations.html">
+        <span class="nav-num">03</span>Presentations &amp; Delivery
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./4- Exam Prep Midterm I.html">
+        <span class="nav-num">04</span>Exam Prep: Midterm I
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./5- Technical Research.html">
+        <span class="nav-num">05</span>Technical Research &amp; IEEE Documentation
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./6- Formatting Reports and Proposals.html">
+        <span class="nav-num">06</span>Formatting Reports &amp; Proposals
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./7- Reports for Information and Analysis.html">
+        <span class="nav-num">07</span>Reports for Info &amp; Analysis
+      </a>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./8- Midterm 2 Grand Exam Prep &amp; Solved Past Papers.html">
+        <span class="nav-num">08</span>Midterm 2 Grand Exam Vault
+      </a>
+    </li>
+    <li class="nav-section">
+      <button class="nav-section-title" type="button" aria-expanded="true" aria-controls="topic-list">
+        <span>9. The Job Search</span><span class="chevron" aria-hidden="true">&#9660;</span>
+      </button>
+      <ul class="nav-sublist" id="topic-list">
+        <li>
+          <a href="#search">
+            <span class="nav-num">01</span><span class="nav-topic-title">Employer research</span>
+          </a>
+        </li>
+        <li>
+          <a href="#cover-letter">
+            <span class="nav-num">02</span><span class="nav-topic-title">Cover letters</span>
+          </a>
+        </li>
+        <li>
+          <a href="#resume">
+            <span class="nav-num">03</span><span class="nav-topic-title">Résumés</span>
+          </a>
+        </li>
+        <li>
+          <a href="#interview">
+            <span class="nav-num">04</span><span class="nav-topic-title">Interview skills</span>
+          </a>
+        </li>
+        <li>
+          <a href="#practice">
+            <span class="nav-num">05</span><span class="nav-topic-title">Practice</span>
+          </a>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <a class="nav-module-link" href="./10- Fall 2026 Final Exam Guide.html">
+        <span class="nav-num">10</span>Fall 2026 Final Exam Guide
+      </a>
+    </li>
+    <li><a class="nav-module-link" href="../index.html">&larr; Semester 5 notes</a></li>
+  </ul>
+</nav>
+<main id="main-content">
+<div class="module-container">
   <header class="module-header">
     <p class="module-eyebrow">Technical &amp; Business Writing · Chapter 16</p>
     <h1 class="module-title">The Job Search</h1>
     <p>Research the employer, match your evidence to the vacancy, write a cover letter and prepare for the interview.</p>
   </header>
-  <nav aria-label="On this page">
-    <a href="#search">Employer research</a>
-    <a href="#cover-letter">Cover letters</a>
-    <a href="#resume">Résumés</a>
-    <a href="#interview">Interview skills</a>
-    <a href="#practice">Practice</a>
-  </nav>
 
   <section class="topic-card" id="search">
-    <h2>Researching occupations, employers and jobs</h2>
+    <h2><span class="topic-num">1</span>Researching occupations, employers and jobs</h2>
     <ol>
       <li><strong>Inventory your evidence.</strong> List courses, projects, work, volunteering and outcomes you can explain. Translate “I am organized” into work a reader can check, such as “Tracked and closed 24 event support requests over three days.”</li>
       <li><strong>Research the occupation.</strong> Use your placement office, library, alumni, professional associations and networking. An informational interview helps you learn about typical duties, entry routes and useful preparation.</li>
@@ -47,7 +131,7 @@
   </section>
 
   <section class="topic-card" id="cover-letter">
-    <h2>Writing the job application or cover letter</h2>
+    <h2><span class="topic-num">2</span>Writing the job application or cover letter</h2>
     <p>The application letter and résumé are designed to secure an interview. A solicited letter answers an advertised vacancy and names its source. An unsolicited letter enquires about a specific type of work and explains the reason for approaching that organization.</p>
     <ul>
       <li><strong>A · Abstract/opening.</strong> Apply for the exact title, give the vacancy source or referral if supplied and state your strongest match. Add a specific reason for your interest when you have one.</li>
@@ -73,7 +157,7 @@
   </section>
 
   <section class="topic-card" id="resume">
-    <h2>Résumé basics</h2>
+    <h2><span class="topic-num">3</span>Résumé basics</h2>
     <p>A résumé is a scannable record of qualifications. The letter explains selected evidence for this employer. Include accurate contact details, relevant education, experience or projects and skills you can demonstrate. Lead with the most relevant information, use consistent headings and dates, and follow the employer’s file instructions. One page is usually sufficient for a student.</p>
     <div class="table-scroll" tabindex="0" role="region" aria-label="Three résumé formats">
       <table>
@@ -89,7 +173,7 @@
   </section>
 
   <section class="topic-card" id="interview">
-    <h2>Interview skills</h2>
+    <h2><span class="topic-num">4</span>Interview skills</h2>
     <div class="table-scroll" tabindex="0" role="region" aria-label="Four types of interview preparation">
       <table>
         <thead><tr><th scope="col">Preparation</th><th scope="col">What to do</th></tr></thead>
@@ -126,7 +210,7 @@
   </section>
 
   <section class="topic-card" id="practice">
-    <h2>Apply the chapter</h2>
+    <h2><span class="topic-num">5</span>Apply the chapter</h2>
     <p><strong>Cover letter.</strong> A university IT help desk advertises a student assistant to log support requests, explain troubleshooting steps and work two afternoons per week. A candidate organized 24 requests at a campus event, wrote a one-page Wi-Fi guide and is free on Mondays and Wednesdays. Draft a full-block letter.</p>
     <details>
       <summary>Self-check for the application</summary>
@@ -148,6 +232,17 @@
       <a href="../../../TW/slides/Job Search II.pptx">Job Search II</a>.
     </p>
   </section>
+  <nav class="bottom-nav" aria-label="Topic navigation" hidden>
+    <button type="button" id="prev-btn" hidden>
+      <div><span class="btn-label">&larr; Previous</span><span class="btn-title"></span></div>
+    </button>
+    <button type="button" id="next-btn" hidden>
+      <div><span class="btn-label">Next &rarr;</span><span class="btn-title"></span></div>
+    </button>
+  </nav>
+</div>
 </main>
+<button id="back-to-top" type="button" aria-label="Back to top">&#9650;</button>
+<script src="final-notes-nav.js"></script>
 </body>
 </html>
