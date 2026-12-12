@@ -1,0 +1,123 @@
+body.final-notes {
+  display: block;
+  height: auto;
+  overflow: visible;
+  font-family: system-ui, sans-serif;
+}
+
+.final-notes main {
+  width: min(1100px, 100% - 36px);
+  margin: 38px auto 64px;
+}
+
+.final-notes header p:last-child {
+  margin-top: 12px;
+  color: var(--mt);
+}
+
+.final-notes nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  margin: 12px 0 20px;
+}
+
+.final-notes a {
+  color: #ef9b80;
+  text-underline-offset: 3px;
+  overflow-wrap: anywhere;
+}
+
+.final-notes a:focus-visible, .final-notes summary:focus-visible {
+  outline: 2px solid var(--exp-bd);
+  outline-offset: 4px;
+}
+
+.final-notes .topic-card {
+  margin: 22px 0;
+  padding: clamp(16px, 4vw, 34px);
+  overflow: visible;
+}
+
+.final-notes .topic-card h2, .final-notes .topic-card h3 {
+  display: block;
+}
+
+.final-notes .topic-card h3 {
+  margin-top: 22px;
+}
+
+.final-notes .topic-card p, .final-notes .topic-card ul, .final-notes .topic-card ol {
+  margin: 10px 0;
+}
+
+.final-notes .topic-card li {
+  margin-bottom: 5px;
+}
+
+.final-notes .table-scroll {
+  overflow-x: auto;
+  margin: 14px 0;
+}
+
+.final-notes table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.final-notes th, .final-notes td {
+  border: 1px solid #48484f;
+  padding: 9px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.final-notes th {
+  background: var(--bd);
+}
+
+.final-notes .model {
+  background: var(--bg);
+  border: 1px solid var(--bd);
+  border-left: 3px solid var(--exp-bd);
+  padding: 14px 18px;
+  margin: 14px 0;
+  overflow-wrap: anywhere;
+}
+
+.final-notes .model h4 {
+  margin-top: 12px;
+}
+
+.final-notes .source-note {
+  color: var(--mt);
+  font-size: 0.9rem;
+}
+
+@media print {
+  body.final-notes {
+    --tx: #111;
+    --mt: #333;
+    --bg: #fff;
+    --sb: #fff;
+    --bd: #ddd;
+    --ac: #83371f;
+    font-size: 11pt;
+  }
+  .final-notes main {
+    width: 100%;
+    margin: 0;
+  }
+  .final-notes nav {
+    display: none;
+  }
+  .final-notes a {
+    color: #533728;
+  }
+  .final-notes .topic-card :is(p, ul, ol), .final-notes summary {
+    color: var(--tx);
+  }
+  .final-notes h2, .final-notes h3, .final-notes h4 {
+    break-after: avoid;
+  }
+}
